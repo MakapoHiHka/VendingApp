@@ -1,0 +1,57 @@
+﻿<Window x:Class="WpfApp1Api2.Controls.ToastNotification"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        WindowStartupLocation="Manual"
+        SizeToContent="WidthAndHeight">
+
+    <Border x:Name="NotificationBorder" 
+            CornerRadius="8" 
+            Padding="20,15" 
+            Margin="10"
+            BorderThickness="1"
+            BorderBrush="#CCCCCC">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Иконка -->
+            <TextBlock x:Name="IconText" 
+                       Grid.Column="0" 
+                       FontSize="24" 
+                       Margin="0,0,15,0"
+                       VerticalAlignment="Center"/>
+
+            <!-- Текст -->
+            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                <TextBlock x:Name="TitleText" 
+                           FontWeight="Bold" 
+                           FontSize="14"
+                           TextWrapping="Wrap"/>
+                <TextBlock x:Name="MessageText" 
+                           FontSize="12" 
+                           Margin="0,3,0,0"
+                           TextWrapping="Wrap"/>
+            </StackPanel>
+
+            <!-- Кнопка закрытия -->
+            <Button Grid.Column="2" 
+                    Content="×" 
+                    FontSize="18"
+                    Width="25" 
+                    Height="25"
+                    Margin="10,0,0,0"
+                    BorderThickness="0"
+                    Background="Transparent"
+                    Cursor="Hand"
+                    Click="CloseButton_Click"/>
+        </Grid>
+    </Border>
+</Window>

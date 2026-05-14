@@ -1,0 +1,578 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LikeD\\111\\WpfApp1Api2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\addvendingmachinewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\addvendingmachinewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\addvendingmachinewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\addvendingmachinewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\addvendingmachinewindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\addvendingmachinewindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\homepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\homepage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\monitorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\monitorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\monitorpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\monitorpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\converters\\hourstopercentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\converters\\hourstopercentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\pages\\adminpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\pages\\adminpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\models\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\models\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\models\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\models\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\loginwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\loginwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\converters\\statustocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\converters\\statustocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\controls\\toastnotification.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\controls\\toastnotification.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\wpfapp1api2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\wpfapp1api2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|c:\\liked\\111\\wpfapp1api2\\wpfapp1api2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5C430A0E-8C2E-4F95-8D3D-435A4549FEC8}|WpfApp1Api2\\WpfApp1Api2.csproj|solutionrelative:wpfapp1api2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValidationService.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\ValidationService.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Services\\ValidationService.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\ValidationService.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Services\\ValidationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:42:43.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddVendingMachineWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T12:25:59.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddVendingMachineWindow.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAAALkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T11:50:48.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\HomePage.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\HomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T11:42:42.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAgwJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:04:00.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddVendingMachineWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\AddVendingMachineWindow.xaml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T11:55:59.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T11:42:32.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T13:26:06.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\HomePage.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\HomePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T11:42:49.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Services\\ApiService.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\ApiService.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Services\\ApiService.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAswIgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:26:22.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Maintenance.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Maintenance.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Models\\Maintenance.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Maintenance.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Models\\Maintenance.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:24:56.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MonitorPage.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\MonitorPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\MonitorPage.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\MonitorPage.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\MonitorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T14:21:13.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Models\\User.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\User.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Models\\User.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:09:15.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\HomePage.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\HomePage.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\HomePage.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:02:49.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MonitorPage.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\MonitorPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\MonitorPage.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\MonitorPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\MonitorPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:10:08.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Services\\AuthService.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\AuthService.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Services\\AuthService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:27:10.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HoursToPercentConverter.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Converters\\HoursToPercentConverter.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Converters\\HoursToPercentConverter.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Converters\\HoursToPercentConverter.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Converters\\HoursToPercentConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:19:33.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VendingMachine.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\VendingMachine.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Models\\VendingMachine.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\VendingMachine.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Models\\VendingMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:23:37.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:50:45.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Auth.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Models\\Auth.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Auth.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Models\\Auth.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:21:06.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Models\\Sale.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Sale.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Models\\Sale.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:24:09.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Pages\\AdminPage.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Pages\\AdminPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T14:04:29.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Models\\Product.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Models\\Product.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Models\\Product.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:24:35.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\App.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\App.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:53:11.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\App.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\App.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T11:31:21.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\MainWindow.xaml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAvwCcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T13:21:13.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T13:26:00.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StatusToColorConverter.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Converters\\StatusToColorConverter.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Converters\\StatusToColorConverter.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Converters\\StatusToColorConverter.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Converters\\StatusToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:30:11.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:57:04.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\AssemblyInfo.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\AssemblyInfo.cs",
+              "RelativeToolTip": "WpfApp1Api2\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:49:47.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ToastNotification.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Controls\\ToastNotification.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Controls\\ToastNotification.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Controls\\ToastNotification.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Controls\\ToastNotification.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:48:15.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "WpfApp1Api2.csproj",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\WpfApp1Api2.csproj",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\WpfApp1Api2.csproj",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\WpfApp1Api2.csproj",
+              "RelativeToolTip": "WpfApp1Api2\\WpfApp1Api2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-08T12:08:46.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\Services\\NotificationService.cs",
+              "RelativeToolTip": "WpfApp1Api2\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:27:57.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\MainWindow.xaml",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1Api2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-08T11:16:56.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1Api2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\LikeD\\111\\WpfApp1Api2\\WpfApp1Api2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1Api2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T11:16:53.442Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
